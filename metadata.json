@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Form",
+  "description": "Architectural acoustics and custom timber systems engineered for quiet, legible rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
